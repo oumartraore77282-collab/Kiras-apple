@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - KIRA'S APPLE 🍎 - Notre histoire</title>
+    
+    <!-- Favicon Apple -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍎</text></svg>">
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fab fa-apple"></i> KIRA'S APPLE</h1>
+                <span class="apple-emoji">🍎</span>
+            </div>
+            
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="boutique.html"><i class="fas fa-store"></i> Boutique</a></li>
+                    <li><a href="panier.html"><i class="fas fa-shopping-cart"></i> Panier <span id="cartCount" class="cart-count">0</span></a></li>
+                    <li><a href="contact.html"><i class="fas fa-phone-alt"></i> Contact</a></li>
+                    <li><a href="apropos.html" class="active"><i class="fas fa-info-circle"></i> À propos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Bouton WhatsApp -->
+            <a href="https://wa.me/221772824635?text=Bonjour%20KIRA'S%20APPLE%20🍎%20je%20suis%20intéressé%20par%20vos%20produits" 
+               class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>À propos de KIRA'S APPLE</h1>
+            <p>Découvrez notre histoire, nos valeurs et notre engagement</p>
+        </div>
+    </section>
+
+    <!-- Section Histoire -->
+    <section class="about-story">
+        <div class="container">
+            <div class="story-content">
+                <h2>Notre Histoire</h2>
+                <p>Fondée en 2024, <strong>KIRA'S APPLE 🍎</strong> est née d'une passion pour la technologie Apple et d'un désir de rendre les produits Apple accessibles aux Sénégalais.</p>
+                
+                <p>Notre fondateur, passionné par l'innovation et l'excellence, a constaté la difficulté d'accéder à des produits Apple authentiques et de qualité au Sénégal. C'est ainsi qu'est née l'idée de créer une boutique en ligne spécialisée, offrant non seulement des produits de qualité mais aussi un service client d'exception.</p>
+                
+                <p>Depuis nos débuts, nous nous sommes engagés à fournir uniquement des produits <strong>100% authentiques</strong>, avec une <strong>garantie de 6 mois</strong> et un <strong>support client disponible 7j/7</strong>.</p>
+                
+                <div class="mission-vision">
+                    <div class="mission">
+                        <h3><i class="fas fa-bullseye"></i> Notre Mission</h3>
+                        <p>Rendre l'excellence Apple accessible à tous les Sénégalais, avec un service personnalisé et des produits authentiques garantis.</p>
+                    </div>
+                    
+                    <div class="vision">
+                        <h3><i class="fas fa-eye"></i> Notre Vision</h3>
+                        <p>Devenir la référence numéro 1 des produits Apple au Sénégal, reconnue pour notre authenticité, notre fiabilité et notre excellence de service.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="story-image">
+                <div class="image-placeholder">
+                    <i class="fab fa-apple"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Valeurs -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="section-title">Nos Valeurs</h2>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Authenticité</h3>
+                    <p>Tous nos produits sont 100% Apple, avec certificats d'authenticité et garantie constructeur.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Transparence</h3>
+                    <p>Prix clairs, informations détaillées, pas de frais cachés. La confiance avant tout.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Service Client</h3>
+                    <p>Support disponible 7j/7 sur WhatsApp. Nous sommes là pour vous accompagner.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Livraison Rapide</h3>
+                    <p>Livraison sous 24h à Dakar, 72h dans tout le Sénégal. Paiement à la livraison possible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Garantie -->
+    <section class="warranty-section">
+        <div class="container">
+            <h2 class="section-title">Notre Engagement Qualité</h2>
+            
+            <div class="warranty-content">
+                <div class="warranty-badge">
+                    <i class="fas fa-award"></i>
+                    <span>6 MOIS<br>GARANTIE</span>
+                </div>
+                
+                <div class="warranty-details">
+                    <h3>Garantie 6 mois sur tous nos produits</h3>
+                    
+                    <ul class="warranty-list">
+                        <li><i class="fas fa-check"></i> <strong>Garantie constructeur</strong> : Tous nos produits bénéficient de la garantie officielle Apple</li>
+                        <li><i class="fas fa-check"></i> <strong>Support technique</strong> : Assistance gratuite pour l'installation et la configuration</li>
+                        <li><i class="fas fa-check"></i> <strong>Retour sous 14 jours</strong> : Vous pouvez retourner un produit sous 14 jours s'il ne vous convient pas</li>
+                        <li><i class="fas fa-check"></i> <strong>SAV local</strong> : Service après-vente disponible à Dakar pour les réparations</li>
+                        <li><i class="fas fa-check"></i> <strong>Pièces détachées</strong> : Stock de pièces détachées originales pour les réparations</li>
+                    </ul>
+                    
+                    <div class="warranty-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p>La garantie couvre les défauts de fabrication. Elle ne couvre pas les dommages physiques dus à une mauvaise utilisation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Statistiques -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Clients satisfaits</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Produits authentiques</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number">24h</div>
+                    <div class="stat-label">Livraison Dakar</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number">6 mois</div>
+                    <div class="stat-label">Garantie</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fab fa-apple"></i> KIRA'S APPLE</h3>
+                    <p>Votre boutique de confiance pour les produits Apple au Sénégal. Excellence, authenticité et service premium.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/221772824635" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="panier.html">Panier</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 77 282 46 35</li>
+                        <li><i class="fas fa-envelope"></i> contact@kirasapple.sn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Paiements acceptés</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">Wave</div>
+                        <div class="payment-method">Orange Money</div>
+                        <div class="payment-method">Free Money</div>
+                        <div class="payment-method">Espèces</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2024</span> KIRA'S APPLE 🍎. Tous droits réservés.</p>
+                <p>Ce site est un projet éducatif - Les produits Apple sont la propriété d'Apple Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Panier flottant -->
+    <a href="panier.html" class="floating-cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="floatingCartCount" class="cart-count">0</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="../js/cart.js"></script>
+    
+    <!-- Styles supplémentaires pour la page à propos -->
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: var(--white);
+            padding: var(--space-xl) 0;
+            text-align: center;
+        }
+        
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .page-hero p {
+            color: var(--silver);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .about-story {
+            padding: var(--space-xl) 0;
+        }
+        
+        .about-story .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+        }
+        
+        .story-content h2 {
+            font-size: 2rem;
+            margin-bottom: var(--space-lg);
+            color: var(--primary);
+        }
+        
+        .story-content p {
+            margin-bottom: var(--space-md);
+            line-height: 1.7;
+            color: var(--text);
+        }
+        
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-lg);
+            margin-top: var(--space-xl);
+        }
+        
+        .mission, .vision {
+            background-color: var(--white);
+            padding: var(--space-lg);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .mission h3, .vision h3 {
+            font-size: 1.3rem;
+            margin-bottom: var(--space-md);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .mission p, .vision p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #f5f5f7 0%, #e8e8e8 100%);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed var(--silver);
+        }
+        
+        .image-placeholder i {
+            font-size: 10rem;
+            color: var(--silver);
+        }
+        
+        .values-section {
+            padding: var(--space-xl) 0;
+            background-color: var(--gray);
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .value-card {
+            background-color: var(--white);
+            padding: var(--space-lg);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .value-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .value-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: var(--space-xs);
+            color: var(--primary);
+        }
+        
+        .value-card p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        
+        .warranty-section {
+            padding: var(--space-xl) 0;
+        }
+        
+        .warranty-content {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: var(--space-xl);
+            align-items: start;
+            background-color: var(--white);
+            padding: var(--space-xl);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .warranty-badge {
+            background: linear-gradient(135deg, #34c759 0%, #2db54d 100%);
+            color: var(--white);
+            padding: var(--space-lg);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            min-width: 150px;
+        }
+        
+        .warranty-badge i {
+            font-size: 3rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .warranty-badge span {
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        
+        .warranty-details h3 {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-lg);
+            color: var(--primary);
+        }
+        
+        .warranty-list {
+            list-style: none;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .warranty-list li {
+            margin-bottom: var(--space-sm);
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-sm);
+        }
+        
+        .warranty-list i.fa-check {
+            color: #34c759;
+            margin-top: 4px;
+        }
+        
+        .warranty-note {
+            background-color: rgba(52, 199, 89, 0.1);
+            border: 1px solid rgba(52, 199, 89, 0.3);
+            border-radius: var(--radius-md);
+            padding: var(--space-md);
+            display: flex;
+            gap: var(--space-sm);
+            align-items: flex-start;
+        }
+        
+        .warranty-note i {
+            color: #2db54d;
+            font-size: 1.2rem;
+            margin-top: 2px;
+        }
+        
+        .warranty-note p {
+            color: var(--text);
+            font-size: 0.9rem;
+        }
+        
+        .stats-section {
+            padding: var(--space-xl) 0;
+            background-color: var(--primary);
+            color: var(--white);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-lg);
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: var(--space-lg);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: var(--space-xs);
+            color: var(--white);
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--silver);
+        }
+        
+        @media (max-width: 768px) {
+            .about-story .container {
+                grid-template-columns: 1fr;
+            }
+            
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+            
+            .warranty-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .warranty-list li {
+                text-align: left;
+            }
+            
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .story-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .image-placeholder {
+                height: 300px;
+            }
+            
+            .image-placeholder i {
+                font-size: 6rem;
+            }
+        }
+    </style>
+</body>
+</html>

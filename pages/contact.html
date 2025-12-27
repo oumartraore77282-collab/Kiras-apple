@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - KIRA'S APPLE 🍎 - Nous contacter</title>
+    
+    <!-- Favicon Apple -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍎</text></svg>">
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fab fa-apple"></i> KIRA'S APPLE</h1>
+                <span class="apple-emoji">🍎</span>
+            </div>
+            
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="boutique.html"><i class="fas fa-store"></i> Boutique</a></li>
+                    <li><a href="panier.html"><i class="fas fa-shopping-cart"></i> Panier <span id="cartCount" class="cart-count">0</span></a></li>
+                    <li><a href="contact.html" class="active"><i class="fas fa-phone-alt"></i> Contact</a></li>
+                    <li><a href="apropos.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Bouton WhatsApp -->
+            <a href="https://wa.me/221772824635?text=Bonjour%20KIRA'S%20APPLE%20🍎%20je%20suis%20intéressé%20par%20vos%20produits" 
+               class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes à votre écoute pour toutes vos questions</p>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <h2><i class="fas fa-comments"></i> Contact rapide</h2>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <p>Réponse rapide 7j/7</p>
+                            <a href="https://wa.me/221772824635" class="contact-link" target="_blank">
+                                <strong>77 282 46 35</strong>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <p>Du lundi au vendredi, 9h-18h</p>
+                            <a href="tel:+221772824635" class="contact-link">
+                                <strong>77 282 46 35</strong>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>Réponse sous 24h</p>
+                            <a href="mailto:contact@kirasapple.sn" class="contact-link">
+                                <strong>contact@kirasapple.sn</strong>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Adresse</h3>
+                            <p>Retrait sur rendez-vous</p>
+                            <p><strong>Dakar, Sénégal</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h3>Réseaux sociaux</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/221772824635" class="social-icon" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulaire de contact -->
+                <div class="contact-form">
+                    <h2><i class="fas fa-paper-plane"></i> Envoyez un message</h2>
+                    <p>Remplissez ce formulaire et nous vous répondrons rapidement.</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Téléphone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="commande">Commande</option>
+                                <option value="produit">Question sur un produit</option>
+                                <option value="livraison">Livraison</option>
+                                <option value="garantie">Garantie & SAV</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-question-circle"></i> Comment passer commande ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>1. Ajoutez les produits à votre panier<br>
+                           2. Rendez-vous dans votre panier<br>
+                           3. Cliquez sur "Commander"<br>
+                           4. Suivez les instructions de paiement</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-question-circle"></i> Quels sont les moyens de paiement ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nous acceptons :<br>
+                           • Wave (77 282 46 35)<br>
+                           • Orange Money (77 282 46 35)<br>
+                           • Free Money (77 282 46 35)<br>
+                           • Espèces (sur rendez-vous)</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-question-circle"></i> Délai de livraison ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>• Dakar : 24h après confirmation de paiement<br>
+                           • Autres villes : 48-72h après confirmation<br>
+                           • Livraison gratuite à partir de 200 000 FCFA</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3><i class="fas fa-question-circle"></i> Quelle est votre garantie ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tous nos produits bénéficient d'une garantie de 6 mois. En cas de problème, contactez-nous sur WhatsApp avec votre numéro de commande.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fab fa-apple"></i> KIRA'S APPLE</h3>
+                    <p>Votre boutique de confiance pour les produits Apple au Sénégal. Excellence, authenticité et service premium.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/221772824635" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="panier.html">Panier</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 77 282 46 35</li>
+                        <li><i class="fas fa-envelope"></i> contact@kirasapple.sn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Paiements acceptés</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">Wave</div>
+                        <div class="payment-method">Orange Money</div>
+                        <div class="payment-method">Free Money</div>
+                        <div class="payment-method">Espèces</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2024</span> KIRA'S APPLE 🍎. Tous droits réservados.</p>
+                <p>Ce site est un projet éducatif - Les produits Apple sont la propriété d'Apple Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Panier flottant -->
+    <a href="panier.html" class="floating-cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="floatingCartCount" class="cart-count">0</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="../js/cart.js"></script>
+    
+    <!-- Script pour la page contact -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartCount();
+            
+            // Gestion du formulaire de contact
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Récupérer les données du formulaire
+                    const formData = {
+                        name: document.getElementById('name').value,
+                        phone: document.getElementById('phone').value,
+                        email: document.getElementById('email').value,
+                        subject: document.getElementById('subject').value,
+                        message: document.getElementById('message').value
+                    };
+                    
+                    // Préparer le message WhatsApp
+                    const whatsappMessage = `*NOUVEAU MESSAGE DEPUIS LE SITE KIRA'S APPLE 🍎*\n\n` +
+                                          `Nom: ${formData.name}\n` +
+                                          `Téléphone: ${formData.phone}\n` +
+                                          `Email: ${formData.email || 'Non renseigné'}\n` +
+                                          `Sujet: ${formData.subject}\n\n` +
+                                          `Message:\n${formData.message}`;
+                    
+                    // Ouvrir WhatsApp avec le message pré-rempli
+                    const whatsappUrl = `https://wa.me/221772824635?text=${encodeURIComponent(whatsappMessage)}`;
+                    window.open(whatsappUrl, '_blank');
+                    
+                    // Réinitialiser le formulaire
+                    contactForm.reset();
+                    
+                    // Afficher une confirmation
+                    showNotification('Formulaire envoyé ! Vous allez être redirigé vers WhatsApp.');
+                });
+            }
+            
+            // Gestion de la FAQ (accordéon)
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const item = this.parentElement;
+                    const answer = item.querySelector('.faq-answer');
+                    const icon = this.querySelector('.fa-chevron-down');
+                    
+                    // Fermer tous les autres
+                    document.querySelectorAll('.faq-item').forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                            otherItem.querySelector('.faq-answer').style.maxHeight = null;
+                            otherItem.querySelector('.fa-chevron-down').style.transform = 'rotate(0deg)';
+                        }
+                    });
+                    
+                    // Ouvrir/fermer celui-ci
+                    item.classList.toggle('active');
+                    
+                    if (item.classList.contains('active')) {
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                        icon.style.transform = 'rotate(180deg)';
+                    } else {
+                        answer.style.maxHeight = null;
+                        icon.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+    </script>
+    
+    <!-- Styles supplémentaires pour la page contact -->
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: var(--white);
+            padding: var(--space-xl) 0;
+            text-align: center;
+        }
+        
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .page-hero p {
+            color: var(--silver);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .contact-section {
+            padding: var(--space-xl) 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+        }
+        
+        .contact-info h2,
+        .contact-form h2 {
+            font-size: 1.8rem;
+            margin-bottom: var(--space-lg);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .contact-form p {
+            color: var(--text-light);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .contact-method {
+            display: flex;
+            gap: var(--space-md);
+            align-items: flex-start;
+            margin-bottom: var(--space-lg);
+            padding-bottom: var(--space-md);
+            border-bottom: 1px solid var(--silver);
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-details h3 {
+            font-size: 1.2rem;
+            margin-bottom: var(--space-xs);
+            color: var(--primary);
+        }
+        
+        .contact-details p {
+            color: var(--text-light);
+            margin-bottom: var(--space-xs);
+            font-size: 0.9rem;
+        }
+        
+        .contact-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-link:hover {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+        
+        .social-contact {
+            margin-top: var(--space-xl);
+        }
+        
+        .social-contact h3 {
+            font-size: 1.3rem;
+            margin-bottom: var(--space-md);
+            color: var(--primary);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: var(--space-sm);
+        }
+        
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .form-group {
+            margin-bottom: var(--space-md);
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: var(--space-xs);
+            font-weight: 500;
+            color: var(--text);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: var(--space-sm);
+            border: 2px solid var(--silver);
+            border-radius: var(--radius-md);
+            font-family: var(--font-main);
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        .faq-section {
+            padding: var(--space-xl) 0;
+            background-color: var(--gray);
+        }
+        
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .faq-question {
+            padding: var(--space-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background-color: var(--gray);
+        }
+        
+        .faq-question h3 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .faq-question i.fa-chevron-down {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-answer {
+            padding: 0 var(--space-lg);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-answer p {
+            color: var(--text);
+            padding-bottom: var(--space-lg);
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-info h2,
+            .contact-form h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</body>
+</html>

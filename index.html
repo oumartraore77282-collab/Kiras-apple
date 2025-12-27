@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIRA'S APPLE 🍎 - L'excellence Apple à portée de main</title>
+    
+    <!-- Favicon Apple -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍎</text></svg>">
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome pour icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header et Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fab fa-apple"></i> KIRA'S APPLE</h1>
+                <span class="apple-emoji">🍎</span>
+            </div>
+            
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="pages/boutique.html"><i class="fas fa-store"></i> Boutique</a></li>
+                    <li><a href="pages/panier.html"><i class="fas fa-shopping-cart"></i> Panier <span id="cartCount" class="cart-count">0</span></a></li>
+                    <li><a href="pages/contact.html"><i class="fas fa-phone-alt"></i> Contact</a></li>
+                    <li><a href="pages/apropos.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Bouton WhatsApp fixe -->
+            <a href="https://wa.me/221772824635?text=Bonjour%20KIRA'S%20APPLE%20🍎%20je%20suis%20intéressé%20par%20vos%20produits" 
+               class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Section Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>L'excellence Apple à portée de main</h2>
+                <p>Découvrez notre sélection premium d'iPhone et accessoires Apple au meilleur prix en FCFA</p>
+                <a href="pages/boutique.html" class="btn btn-primary">Voir la boutique</a>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder pour image iPhone -->
+                <div class="iphone-placeholder">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Catégories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Nos Catégories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>iPhone</h3>
+                    <p>Modèles neufs et reconditionnés</p>
+                    <a href="pages/boutique.html#iphones" class="btn btn-outline">Voir les iPhone</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Accessoires</h3>
+                    <p>Chargeurs, coques, AirPods</p>
+                    <a href="pages/boutique.html#accessoires" class="btn btn-outline">Voir les accessoires</a>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Garantie</h3>
+                    <p>6 mois sur tous nos produits</p>
+                    <a href="pages/apropos.html" class="btn btn-outline">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Produits en vedette -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Produits en Vedette</h2>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Les produits seront chargés par JavaScript -->
+                <div class="loading">
+                    <i class="fas fa-spinner fa-spin"></i> Chargement des produits...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pourquoi nous choisir -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">Pourquoi KIRA'S APPLE ?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Livraison rapide</h3>
+                    <p>Livraison sous 24h à Dakar, 72h partout au Sénégal</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-lock"></i>
+                    <h3>Paiement sécurisé</h3>
+                    <p>Wave, Orange Money, garantie de remboursement</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Produits authentiques</h3>
+                    <p>Tous nos produits Apple sont 100% originaux</p>
+                </div>
+                
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>Support client</h3>
+                    <p>Assistance 7j/7 via WhatsApp</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fab fa-apple"></i> KIRA'S APPLE</h3>
+                    <p>Votre boutique de confiance pour les produits Apple au Sénégal. Excellence, authenticité et service premium.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/221772824635" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="pages/boutique.html">Boutique</a></li>
+                        <li><a href="pages/panier.html">Panier</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 77 282 46 35</li>
+                        <li><i class="fas fa-envelope"></i> contact@kirasapple.sn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Paiements acceptés</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">Wave</div>
+                        <div class="payment-method">Orange Money</div>
+                        <div class="payment-method">Free Money</div>
+                        <div class="payment-method">Espèces</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 KIRA'S APPLE 🍎. Tous droits réservés.</p>
+                <p>Ce site est un projet éducatif - Les produits Apple sont la propriété d'Apple Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Panier flottant (mobile) -->
+    <a href="pages/panier.html" class="floating-cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="floatingCartCount" class="cart-count">0</span>
+    </a>
+
+    <!-- Scripts JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+    
+    <!-- Script pour cette page -->
+    <script>
+        // Charger les produits en vedette
+        document.addEventListener('DOMContentLoaded', function() {
+            loadFeaturedProducts();
+            updateCartCount();
+        });
+        
+        function loadFeaturedProducts() {
+            const featuredProducts = [
+                {
+                    id: 1,
+                    name: "iPhone 14 Pro",
+                    price: "750 000",
+                    category: "iphone",
+                    image: "https://placehold.co/400x300/1a1a1a/ffffff?text=iPhone+14+Pro"
+                },
+                {
+                    id: 2,
+                    name: "AirPods Pro",
+                    price: "150 000",
+                    category: "accessoire",
+                    image: "https://placehold.co/400x300/1a1a1a/ffffff?text=AirPods+Pro"
+                },
+                {
+                    id: 3,
+                    name: "iPhone 13",
+                    price: "550 000",
+                    category: "iphone",
+                    image: "https://placehold.co/400x300/1a1a1a/ffffff?text=iPhone+13"
+                },
+                {
+                    id: 4,
+                    name: "Chargeur 20W",
+                    price: "25 000",
+                    category: "accessoire",
+                    image: "https://placehold.co/400x300/1a1a1a/ffffff?text=Chargeur+20W"
+                }
+            ];
+            
+            const container = document.getElementById('featuredProducts');
+            container.innerHTML = '';
+            
+            featuredProducts.forEach(product => {
+                const productHTML = `
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="${product.image}" alt="${product.name}" loading="lazy">
+                            <div class="product-category">${product.category === 'iphone' ? 'iPhone' : 'Accessoire'}</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>${product.name}</h3>
+                            <div class="product-price">${product.price} FCFA</div>
+                            <button class="btn btn-add-to-cart" onclick="addToCart(${product.id}, '${product.name}', ${parseInt(product.price.replace(/\s/g, ''))}, '${product.image}')">
+                                <i class="fas fa-cart-plus"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += productHTML;
+            });
+        }
+    </script>
+</body>
+</html>

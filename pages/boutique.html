@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - KIRA'S APPLE 🍎 - iPhones et Accessoires</title>
+    
+    <!-- Favicon Apple -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍎</text></svg>">
+    
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fab fa-apple"></i> KIRA'S APPLE</h1>
+                <span class="apple-emoji">🍎</span>
+            </div>
+            
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="boutique.html" class="active"><i class="fas fa-store"></i> Boutique</a></li>
+                    <li><a href="panier.html"><i class="fas fa-shopping-cart"></i> Panier <span id="cartCount" class="cart-count">0</span></a></li>
+                    <li><a href="contact.html"><i class="fas fa-phone-alt"></i> Contact</a></li>
+                    <li><a href="apropos.html"><i class="fas fa-info-circle"></i> À propos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Bouton WhatsApp -->
+            <a href="https://wa.me/221772824635?text=Bonjour%20KIRA'S%20APPLE%20🍎%20je%20suis%20intéressé%20par%20vos%20produits" 
+               class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Notre Boutique Apple</h1>
+            <p>Découvrez notre sélection exclusive d'iPhone et accessoires Apple</p>
+        </div>
+    </section>
+
+    <!-- Filtres de catégories -->
+    <section class="filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">
+                    <i class="fas fa-th-large"></i> Tous les produits
+                </button>
+                <button class="filter-btn" data-category="iphone">
+                    <i class="fas fa-mobile-alt"></i> iPhone
+                </button>
+                <button class="filter-btn" data-category="accessoire">
+                    <i class="fas fa-headphones"></i> Accessoires
+                </button>
+            </div>
+            
+            <div class="filter-info">
+                <span id="productCount">10 produits</span>
+                <div class="sort-select">
+                    <label for="sort"><i class="fas fa-sort-amount-down"></i> Trier par :</label>
+                    <select id="sort">
+                        <option value="default">Par défaut</option>
+                        <option value="price-asc">Prix croissant</option>
+                        <option value="price-desc">Prix décroissant</option>
+                        <option value="name-asc">Nom A-Z</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Produits -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="productsContainer">
+                <!-- Les produits seront chargés par JavaScript -->
+                <div class="loading">
+                    <i class="fas fa-spinner fa-spin"></i> Chargement des produits...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Promotion -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <h3><i class="fas fa-gift"></i> Livraison Gratuite !</h3>
+                <p>Pour toute commande supérieure à 200 000 FCFA</p>
+                <a href="panier.html" class="btn btn-primary">Voir mon panier</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Garantie -->
+    <section class="warranty">
+        <div class="container">
+            <h2 class="section-title">Garantie et Service</h2>
+            <div class="warranty-grid">
+                <div class="warranty-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Garantie 6 mois</h3>
+                    <p>Tous nos produits bénéficient d'une garantie de 6 mois</p>
+                </div>
+                
+                <div class="warranty-item">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3>Retour sous 14 jours</h3>
+                    <p>Vous pouvez retourner un produit sous 14 jours</p>
+                </div>
+                
+                <div class="warranty-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>Support technique</h3>
+                    <p>Assistance technique gratuite après-vente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fab fa-apple"></i> KIRA'S APPLE</h3>
+                    <p>Votre boutique de confiance pour les produits Apple au Sénégal. Excellence, authenticité et service premium.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/221772824635" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="panier.html">Panier</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 77 282 46 35</li>
+                        <li><i class="fas fa-envelope"></i> contact@kirasapple.sn</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Paiements acceptés</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">Wave</div>
+                        <div class="payment-method">Orange Money</div>
+                        <div class="payment-method">Free Money</div>
+                        <div class="payment-method">Espèces</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2024</span> KIRA'S APPLE 🍎. Tous droits réservés.</p>
+                <p>Ce site est un projet éducatif - Les produits Apple sont la propriété d'Apple Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Panier flottant -->
+    <a href="panier.html" class="floating-cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="floatingCartCount" class="cart-count">0</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+    <script src="../js/cart.js"></script>
+    
+    <!-- Script spécifique à la boutique -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Charger les produits
+            loadProducts();
+            updateCartCount();
+            
+            // Gestion des filtres
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const sortSelect = document.getElementById('sort');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Retirer la classe active de tous les boutons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Ajouter la classe active au bouton cliqué
+                    this.classList.add('active');
+                    
+                    // Filtrer les produits
+                    const category = this.getAttribute('data-category');
+                    filterProducts(category);
+                });
+            });
+            
+            // Gestion du tri
+            if (sortSelect) {
+                sortSelect.addEventListener('change', function() {
+                    sortProducts(this.value);
+                });
+            }
+            
+            // Mettre à jour le compteur de produits
+            updateProductCount();
+        });
+        
+        function filterProducts(category) {
+            const products = document.querySelectorAll('.product-card');
+            let visibleCount = 0;
+            
+            products.forEach(product => {
+                if (category === 'all' || product.getAttribute('data-category') === category) {
+                    product.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+            
+            updateProductCount(visibleCount);
+        }
+        
+        function sortProducts(sortBy) {
+            const container = document.getElementById('productsContainer');
+            const products = Array.from(container.querySelectorAll('.product-card'));
+            
+            products.sort((a, b) => {
+                const priceA = parseInt(a.querySelector('.product-price').textContent.replace(/\s/g, ''));
+                const priceB = parseInt(b.querySelector('.product-price').textContent.replace(/\s/g, ''));
+                const nameA = a.querySelector('h3').textContent.toLowerCase();
+                const nameB = b.querySelector('h3').textContent.toLowerCase();
+                
+                switch(sortBy) {
+                    case 'price-asc':
+                        return priceA - priceB;
+                    case 'price-desc':
+                        return priceB - priceA;
+                    case 'name-asc':
+                        return nameA.localeCompare(nameB);
+                    default:
+                        return 0;
+                }
+            });
+            
+            // Réorganiser les produits dans le conteneur
+            products.forEach(product => {
+                container.appendChild(product);
+            });
+        }
+        
+        function updateProductCount(count) {
+            const countElement = document.getElementById('productCount');
+            if (countElement) {
+                if (count !== undefined) {
+                    countElement.textContent = `${count} produit${count > 1 ? 's' : ''}`;
+                } else {
+                    const totalProducts = document.querySelectorAll('.product-card').length;
+                    countElement.textContent = `${totalProducts} produit${totalProducts > 1 ? 's' : ''}`;
+                }
+            }
+        }
+        
+        // Surcharger la fonction loadProducts pour ajouter des attributs de catégorie
+        const originalLoadProducts = window.loadProducts;
+        window.loadProducts = function() {
+            if (originalLoadProducts) originalLoadProducts();
+            
+            // Ajouter l'attribut data-category à chaque carte produit
+            setTimeout(() => {
+                const productCards = document.querySelectorAll('.product-card');
+                productCards.forEach(card => {
+                    const productId = parseInt(card.getAttribute('data-id'));
+                    const product = PRODUCTS_DATA.find(p => p.id === productId);
+                    if (product) {
+                        card.setAttribute('data-category', product.category);
+                    }
+                });
+                
+                updateProductCount();
+            }, 100);
+        };
+    </script>
+    
+    <!-- Styles supplémentaires pour la page boutique -->
+    <style>
+        .page-hero {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: var(--white);
+            padding: var(--space-xl) 0;
+            text-align: center;
+        }
+        
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            margin-bottom: var(--space-sm);
+        }
+        
+        .page-hero p {
+            color: var(--silver);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .filters {
+            padding: var(--space-lg) 0;
+            background-color: var(--gray);
+        }
+        
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-sm);
+            justify-content: center;
+            margin-bottom: var(--space-md);
+        }
+        
+        .filter-btn {
+            background-color: var(--white);
+            border: 2px solid var(--silver);
+            color: var(--text);
+            padding: var(--space-xs) var(--space-md);
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background-color: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+        
+        .filter-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--space-md);
+        }
+        
+        .sort-select {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .sort-select select {
+            padding: var(--space-xs) var(--space-sm);
+            border: 2px solid var(--silver);
+            border-radius: var(--radius-sm);
+            background-color: var(--white);
+            color: var(--text);
+        }
+        
+        .products-section {
+            padding: var(--space-xl) 0;
+        }
+        
+        .promo-banner {
+            background: linear-gradient(135deg, #34c759 0%, #2db54d 100%);
+            color: var(--white);
+            padding: var(--space-lg) 0;
+            margin: var(--space-xl) 0;
+        }
+        
+        .promo-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-lg);
+            text-align: center;
+        }
+        
+        .promo-content h3 {
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: var(--space-xs);
+        }
+        
+        .promo-content p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .warranty {
+            padding: var(--space-xl) 0;
+            background-color: var(--gray);
+        }
+        
+        .warranty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-lg);
+        }
+        
+        .warranty-item {
+            text-align: center;
+            padding: var(--space-lg);
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .warranty-item i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .warranty-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: var(--space-xs);
+            color: var(--primary);
+        }
+        
+        .warranty-item p {
+            color: var(--text-light);
+        }
+        
+        @media (max-width: 768px) {
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .filter-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .filter-info {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+            }
+            
+            .promo-content {
+                flex-direction: column;
+                gap: var(--space-md);
+            }
+        }
+    </style>
+</body>
+</html>
